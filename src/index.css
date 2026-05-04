@@ -18,7 +18,7 @@ body {
 
 input,
 textarea {
-  width: 100%;
+  width: 95%;
   margin: 8px 0;
   padding: 8px;
 }
@@ -36,6 +36,6 @@ button {
 }
 
 .search {
-  width: 100%;
+  width: 95%;
   padding: 10px;
 }
